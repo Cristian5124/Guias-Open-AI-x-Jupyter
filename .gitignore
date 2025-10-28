@@ -1,0 +1,13 @@
+# Ignore environment files containing secrets
+# Ignore any file named .env anywhere in the repository
+*.env
+**/.env
+
+# Optional: keep an example env if you want to track a template
+!.env.example
+
+# Common ignores
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
